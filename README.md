@@ -3,10 +3,10 @@
 An AI-powered cybersecurity system that detects suspicious insider behavior by analyzing user login activity, device usage, HTTP activity, and behavioral patterns.
 
 ## 🚀 Live Demo
-
-https://insider-threat-detection-8bkj3labhaadveyaaaqpx.streamlit.app/
+https://insider-threat-detection-8bkj3lahhaadveyaaaqzpx.streamlit.app/
 
 ## 📌 Project Overview
+
 
 Insider threats occur when authorized users misuse their access to an organization's systems or data.
 
