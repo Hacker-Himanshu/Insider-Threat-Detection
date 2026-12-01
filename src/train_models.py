@@ -1,106 +1,117 @@
-import os
 import pandas as pd
 import numpy as np
-
-from sklearn.ensemble import IsolationForest, RandomForestClassifier
-from sklearn.cluster import KMeans
-from sklearn.preprocessing import StandardScaler
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
+from pathlib import Path
 import joblib
 
+from sklearn.ensemble import IsolationForest
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
 
-# ============================================================
-# CONFIGURATION
-# ============================================================
-
-FEATURES_PATH = "data/user_features.csv"
-ANSWERS_PATH = "dataset/answers/insiders.csv"
-
-MODEL_DIR = "models"
-RESULT_DIR = "results"
-
-os.makedirs(MODEL_DIR, exist_ok=True)
-os.makedirs(RESULT_DIR, exist_ok=True)
-
-
-print("=" * 60)
-print("INSIDER THREAT DETECTION - MODEL TRAINING")
-print("=" * 60)
+from privacy import pseudonymize_user, get_privacy_key
 
 
 # ============================================================
-# 1. LOAD FEATURE DATA
+# 1. PROJECT PATHS
 # ============================================================
 
-print("\n[1/6] Loading feature data...")
+BASE_DIR = Path(__file__).resolve().parent.parent
 
-features = pd.read_csv(FEATURES_PATH)
+FEATURES_PATH = BASE_DIR / "data" / "user_features_enhanced.csv"
+MODEL_DIR = BASE_DIR / "models"
+RESULT_DIR = BASE_DIR / "results"
 
-print(f"Users loaded: {len(features)}")
-print(f"Columns: {list(features.columns)}")
+MODEL_DIR.mkdir(exist_ok=True)
+RESULT_DIR.mkdir(exist_ok=True)
+
+OUTPUT_PATH = RESULT_DIR / "insider_threat_results.csv"
 
 
 # ============================================================
-# 2. PREPARE FEATURES
+# 2. FEATURE COLUMNS
 # ============================================================
 
-print("\n[2/6] Preparing ML features...")
-
-# User ID is not an ML feature
-feature_columns = [
+FEATURE_COLUMNS = [
     "total_logins",
     "after_hours_logins",
     "unique_login_pcs",
+    "unique_login_days",
+    "weekend_logins",
     "total_logoffs",
     "total_device_events",
     "unique_device_pcs",
+    "unique_device_days",
     "device_connects",
     "device_disconnects",
     "http_requests",
     "after_hours_http",
     "unique_http_pcs",
     "unique_urls",
-    "unique_domains"
+    "unique_domains",
+    "unique_http_days",
+    "after_hours_login_ratio",
+    "after_hours_http_ratio",
+    "logins_per_active_day",
+    "http_requests_per_active_day",
+    "http_requests_per_login",
+    "device_events_per_login",
+    "urls_per_100_requests",
+    "domains_per_100_requests",
+    "device_connect_disconnect_ratio"
 ]
 
-# Make sure the required columns exist
-missing_columns = [
-    col for col in feature_columns
+
+print("=" * 65)
+print("INSIDER THREAT DETECTION - MODEL TRAINING")
+print("=" * 65)
+
+
+# ============================================================
+# 3. LOAD DATA
+# ============================================================
+
+print("\n[1/5] Loading enhanced features...")
+
+features = pd.read_csv(FEATURES_PATH)
+
+if "user" not in features.columns:
+    raise ValueError("User identifier column is missing.")
+
+missing = [
+    col for col in FEATURE_COLUMNS
     if col not in features.columns
 ]
 
-if missing_columns:
-    print("ERROR: Missing columns:")
-    print(missing_columns)
-    raise SystemExit
+if missing:
+    raise ValueError(f"Missing features: {missing}")
+
+print("Users loaded:", len(features))
+print("Features loaded:", len(FEATURE_COLUMNS))
 
 
-X = features[feature_columns].copy()
+# ============================================================
+# 4. PREPARE FEATURES
+# ============================================================
 
-# Replace missing/infinite values
+print("\n[2/5] Preparing features...")
+
+X = features[FEATURE_COLUMNS].copy()
+
 X = X.replace([np.inf, -np.inf], np.nan)
 X = X.fillna(0)
 
-# Scale features
 scaler = StandardScaler()
 X_scaled = scaler.fit_transform(X)
 
-# Save scaler
-joblib.dump(
-    scaler,
-    os.path.join(MODEL_DIR, "scaler.pkl")
-)
+joblib.dump(scaler, MODEL_DIR / "scaler.pkl")
 
-print(f"ML features: {len(feature_columns)}")
 print("Feature scaling completed.")
 
 
 # ============================================================
-# 3. ISOLATION FOREST
+# 5. ISOLATION FOREST
 # ============================================================
 
-print("\n[3/6] Training Isolation Forest...")
+print("\n[3/5] Training Isolation Forest...")
 
 isolation_forest = IsolationForest(
     n_estimators=200,
@@ -111,39 +122,34 @@ isolation_forest = IsolationForest(
 
 isolation_forest.fit(X_scaled)
 
-# Isolation Forest:
-# -1 = anomaly
-#  1 = normal
-
-isolation_prediction = isolation_forest.predict(X_scaled)
-
-features["isolation_prediction"] = isolation_prediction
+features["isolation_prediction"] = (
+    isolation_forest.predict(X_scaled)
+)
 
 features["isolation_anomaly"] = (
-    isolation_prediction == -1
+    features["isolation_prediction"] == -1
 ).astype(int)
 
-# Anomaly score
 features["anomaly_score"] = (
     -isolation_forest.score_samples(X_scaled)
 )
 
 joblib.dump(
     isolation_forest,
-    os.path.join(MODEL_DIR, "isolation_forest.pkl")
+    MODEL_DIR / "isolation_forest.pkl"
 )
 
 print(
     "Anomalies detected:",
-    features["isolation_anomaly"].sum()
+    int(features["isolation_anomaly"].sum())
 )
 
 
 # ============================================================
-# 4. K-MEANS CLUSTERING
+# 6. K-MEANS CLUSTERING
 # ============================================================
 
-print("\n[4/6] Training K-Means...")
+print("\n[4/5] Training K-Means...")
 
 kmeans = KMeans(
     n_clusters=3,
@@ -153,148 +159,31 @@ kmeans = KMeans(
 
 features["cluster"] = kmeans.fit_predict(X_scaled)
 
-joblib.dump(
-    kmeans,
-    os.path.join(MODEL_DIR, "kmeans.pkl")
-)
-
-print("Clusters created: 3")
+joblib.dump(kmeans, MODEL_DIR / "kmeans.pkl")
 
 print("\nUsers per cluster:")
 print(features["cluster"].value_counts().sort_index())
 
 
 # ============================================================
-# 5. RANDOM FOREST
+# 7. CALCULATE EXPERIMENTAL RISK INDICATOR
 # ============================================================
 
-print("\n[5/6] Preparing labels for supervised learning...")
+print("\n[5/5] Calculating risk indicators...")
 
-# ============================================================
-# R1 DOES NOT HAVE A DIRECT INSIDER ANSWER KEY
-# Use Isolation Forest anomaly results as pseudo-labels.
-# 0 = Normal user
-# 1 = Anomalous / potential insider user
-# ============================================================
-
-features["insider_label"] = features["isolation_anomaly"].astype(int)
-
-print("\nR1 labels:")
-print(
-    features["insider_label"]
-    .value_counts()
-    .rename({
-        0: "Normal users",
-        1: "Anomalous / Potential Insider users"
-    })
+# Convert anomaly scores into percentile scores.
+features["anomaly_percentile"] = (
+    features["anomaly_score"].rank(pct=True) * 100
 )
 
-# Prepare supervised learning data
-X_rf = features[feature_columns].copy()
-X_rf = X_rf.replace([np.inf, -np.inf], np.nan)
-X_rf = X_rf.fillna(0)
-
-X_rf = scaler.transform(X_rf)
-
-y = features["insider_label"]
-
-
-# Split data
-X_train, X_test, y_train, y_test = train_test_split(
-    X_rf,
-    y,
-    test_size=0.20,
-    random_state=42,
-    stratify=y
-)
-
-
-print("\nTraining Random Forest...")
-
-random_forest = RandomForestClassifier(
-    n_estimators=200,
-    random_state=42,
-    class_weight="balanced",
-    n_jobs=-1
-)
-
-random_forest.fit(X_train, y_train)
-
-# Predictions
-y_pred = random_forest.predict(X_test)
-
-# Probability of insider threat
-y_probability = random_forest.predict_proba(X_rf)[:, 1]
-
-features["random_forest_probability"] = y_probability
-
-features["random_forest_prediction"] = (
-    y_probability >= 0.50
-).astype(int)
-
-
-# Save model
-joblib.dump(
-    random_forest,
-    os.path.join(MODEL_DIR, "random_forest.pkl")
-)
-
-
-# ============================================================
-# 6. EVALUATION
-# ============================================================
-
-print("\n[6/6] RANDOM FOREST RESULTS")
-print("=" * 60)
-
-accuracy = accuracy_score(y_test, y_pred)
-
-print(f"\nAccuracy: {accuracy:.4f}")
-
-print("\nClassification Report:")
-print(
-    classification_report(
-        y_test,
-        y_pred,
-        target_names=["Normal", "Insider"]
-    )
-)
-
-print("\nConfusion Matrix:")
-print(
-    confusion_matrix(
-        y_test,
-        y_pred
-    )
-)
-
-
-# ============================================================
-# SAVE FINAL RESULTS
-# ============================================================
-
-print("\nSaving results...")
-
-# Overall risk score
+# Combine anomaly score and after-hours login ratio.
 features["risk_score"] = (
-    features["random_forest_probability"] * 0.5
+    features["anomaly_percentile"] * 0.70
     +
-    features["isolation_anomaly"] * 0.3
-    +
-    (
-        features["after_hours_logins"]
-        /
-        features["total_logins"].replace(0, 1)
-    ).clip(0, 1) * 0.2
-)
-
-# Convert risk score to percentage
-features["risk_score"] = (
-    features["risk_score"] * 100
+    features["after_hours_login_ratio"].clip(0, 1) * 30
 ).round(2)
 
 
-# Risk category
 def risk_category(score):
 
     if score >= 70:
@@ -303,64 +192,100 @@ def risk_category(score):
     elif score >= 40:
         return "MEDIUM"
 
-    else:
-        return "LOW"
+    return "LOW"
 
 
 features["risk_category"] = (
-    features["risk_score"]
-    .apply(risk_category)
+    features["risk_score"].apply(risk_category)
 )
 
 
-# Save complete results
-OUTPUT_PATH = os.path.join(
-    RESULT_DIR,
-    "insider_threat_results.csv"
+# ============================================================
+# 8. PSEUDONYMIZE USER IDENTIFIERS
+# ============================================================
+
+key = get_privacy_key()
+
+
+def normalize_user(value):
+
+    value = str(value).strip()
+
+    if "/" in value:
+        value = value.split("/")[-1]
+
+    return value.lower()
+
+
+features["anonymous_user_id"] = (
+    features["user"]
+    .apply(normalize_user)
+    .apply(lambda value: pseudonymize_user(value, key))
 )
 
-features.to_csv(
+
+# ============================================================
+# 9. SAVE RESULTS
+# ============================================================
+
+output_columns = [
+    "anonymous_user_id"
+] + FEATURE_COLUMNS + [
+    "isolation_prediction",
+    "isolation_anomaly",
+    "anomaly_score",
+    "anomaly_percentile",
+    "cluster",
+    "risk_score",
+    "risk_category"
+]
+
+features[output_columns].to_csv(
     OUTPUT_PATH,
     index=False
 )
 
 
 # ============================================================
-# TOP SUSPICIOUS USERS
+# 10. DISPLAY SUMMARY
 # ============================================================
 
-print("\n" + "=" * 60)
-print("TOP 20 SUSPICIOUS USERS")
-print("=" * 60)
+print("\n" + "=" * 65)
+print("MODEL TRAINING SUMMARY")
+print("=" * 65)
 
-top_users = features.sort_values(
-    "risk_score",
-    ascending=False
-)[
-    [
-        "user",
-        "risk_score",
-        "risk_category",
-        "isolation_anomaly",
-        "cluster",
-        "random_forest_probability",
-        "total_logins",
-        "after_hours_logins",
-        "http_requests"
-    ]
-].head(20)
+print("Users analyzed:", len(features))
+print("Features used:", len(FEATURE_COLUMNS))
+print("Anomalies detected:", int(features["isolation_anomaly"].sum()))
+
+print("\nRisk category distribution:")
+print(features["risk_category"].value_counts())
+
+print("\nCluster distribution:")
+print(features["cluster"].value_counts().sort_index())
+
+print("\nTop 10 users requiring attention:")
 
 print(
-    top_users.to_string(index=False)
+    features.sort_values(
+        "risk_score",
+        ascending=False
+    )[
+        [
+            "anonymous_user_id",
+            "risk_score",
+            "risk_category",
+            "isolation_anomaly",
+            "cluster"
+        ]
+    ].head(10).to_string(index=False)
 )
 
-
-print("\n" + "=" * 60)
-print("MODEL TRAINING COMPLETE")
-print("=" * 60)
+print("\nResults saved to:")
+print(OUTPUT_PATH)
 
 print("\nModels saved in:")
 print(MODEL_DIR)
 
-print("\nResults saved in:")
-print(OUTPUT_PATH)
+print("\nMODEL TRAINING COMPLETED")
+print("=" * 65)

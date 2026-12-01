@@ -1,0 +1,1001 @@
+anonymous_user_id,role,total_logins,after_hours_logins,after_hours_login_ratio,http_requests,unique_urls,unique_domains,total_device_events,unusual_login,excessive_web_activity,unusual_url_access,unusual_domain_access,unusual_device_activity,indicator_count,alert_reasons,investigation_status
+USER_0235A9B77D62,Administrative Staff,536,0,0.0,7085,1057,1057,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B720C4F50576,Technician,345,0,0.0,14884,1492,1492,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_97118F8F3709,Administrative Staff,345,0,0.0,14926,1442,1442,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_6B469E33F519,Administrative Staff,345,0,0.0,16740,1611,1611,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_75BC5B80947E,Tradesman,345,0,0.0,14715,1511,1511,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_A0A93D2CB9EC,Engineer,345,0,0.0,18489,1774,1774,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_86B0FE35DECF,Engineer,345,0,0.0,18609,1744,1744,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_FB8DBD003627,Technician,639,0,0.0,16684,1638,1638,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_08FACDF02592,Loading Dock,738,0,0.0,17309,1651,1651,655.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_364F108A8034,Technician,345,0,0.0,16568,1584,1584,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_3016D9D83509,Technician,345,0,0.0,16589,1609,1609,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_4980D2A5D303,Administrative Assistant,345,0,0.0,16812,1642,1642,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_4C51A42D4282,Technician,345,0,0.0,20394,1940,1940,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_8767317F8A07,Engineer,394,36,0.09137055837563451,18073,1716,1716,62.0,True,True,True,True,False,4,Unusual after-hours login pattern; HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_C2CE961FFDD9,Senior Manger,345,0,0.0,20380,1894,1894,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_2D0A41DBDA6C,Administrative Assistant,411,0,0.0,16738,1651,1651,516.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_08B92B6BDA8B,Tradesman,345,0,0.0,18502,1720,1720,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_DCAD3243C232,Administrative Assistant,345,0,0.0,16459,1537,1537,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_498C2F771047,Administrative Assistant,345,0,0.0,18228,1688,1688,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_6A424D5C0394,Security,345,0,0.0,12577,1218,1218,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_70499093163F,Director,345,0,0.0,16280,1528,1528,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_2053B6B98ED8,Engineer,345,0,0.0,20966,1812,1812,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_3C9E8FA08F9C,Administrative Staff,345,0,0.0,13939,1319,1319,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_0E92EEAE1F83,Security,345,0,0.0,17363,1614,1614,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_634D47E34CC9,Foreman,116,8,0.06896551724137931,895,149,149,6.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4D22EFF25081,Administrative Staff,458,0,0.0,12638,1272,1272,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_2D612B0AA50E,Tradesman,639,0,0.0,18773,1796,1796,520.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_68A7A56C1E9F,Technician,647,0,0.0,15107,1646,1646,405.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_B61159B60CE9,Technician,685,33,0.04817518248175182,17165,1761,1761,0.0,True,True,True,True,False,4,Unusual after-hours login pattern; HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_7C1088346A39,Engineer,345,0,0.0,17155,1774,1774,459.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_45F798734049,Foreman,345,0,0.0,14434,1468,1468,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_F23651F55260,Administrative Staff,345,0,0.0,14823,1518,1518,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_D0848BF89BE4,Director,345,0,0.0,12161,1305,1305,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3968C35FF729,Administrative Assistant,744,17,0.0228494623655914,13058,1342,1342,352.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_6C19241297B9,Tradesman,345,0,0.0,13308,1341,1341,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_C54CB6F1F913,VP,345,0,0.0,14734,1535,1535,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_84C59D03735E,Security,605,0,0.0,13383,1386,1386,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_96C52955F637,Administrative Staff,676,46,0.06804733727810651,16732,1575,1575,198.0,True,True,True,True,False,4,Unusual after-hours login pattern; HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_35A39017EB7A,Technician,345,0,0.0,11778,1250,1250,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_95C95FCBFCE3,Foreman,345,0,0.0,14696,1419,1419,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_76007FC60640,Engineer,705,56,0.07943262411347518,13772,1398,1398,314.0,True,True,True,True,False,4,Unusual after-hours login pattern; HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_14B139CCFEB4,Administrative Assistant,709,13,0.018335684062059238,15848,1507,1507,589.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_85B054F9ACC7,Engineer,626,0,0.0,12924,1262,1262,198.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_CFA2F99A67D0,Senior Manger,345,0,0.0,14134,1406,1406,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_A7DC2DFC0F20,Tradesman,701,0,0.0,10825,1125,1125,590.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_9C3EA1602DE2,Security,114,6,0.05263157894736842,486,115,115,69.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_5F6F498BAF87,Administrative Staff,345,0,0.0,11074,1125,1125,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D56172233D05,Technician,742,0,0.0,14069,1455,1455,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_B0B548D0E3B5,Administrative Assistant,426,45,0.1056338028169014,13986,1391,1391,40.0,True,True,True,True,False,4,Unusual after-hours login pattern; HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_E448ED9F8291,Senior Manger,345,0,0.0,13682,1411,1411,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DA3F948EB23E,Engineer,345,0,0.0,12171,1246,1246,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_07DBAF9CC0DC,Senior Manger,345,0,0.0,13930,1435,1435,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_06D41ED18287,Administrative Assistant,345,0,0.0,10750,1158,1158,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_1100AAEEE4A5,Technician,345,0,0.0,10795,1096,1096,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E9620731B584,Security,345,0,0.0,10707,1147,1147,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_30130C89AA7C,Security,744,39,0.05241935483870968,13360,1335,1335,11.0,True,True,True,True,False,4,Unusual after-hours login pattern; HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_B8875030A9AC,Administrative Staff,666,37,0.05555555555555555,11310,1152,1152,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_DF05DF4DDF01,Tradesman,345,0,0.0,10703,1211,1211,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_58A5E1B34B94,Technician,712,3,0.004213483146067416,11859,1353,1353,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_0114626A7C15,Engineer,345,0,0.0,12877,1369,1369,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_69A3623B0F54,Administrative Staff,345,0,0.0,13098,1508,1508,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_1DCDBA084772,Technician,345,0,0.0,10929,1139,1139,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_9F361538D7C9,Administrative Staff,345,0,0.0,11723,1234,1234,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_350FF89F2D99,Foreman,621,0,0.0,10450,1116,1116,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_66CA6B196F3F,Engineer,626,0,0.0,10659,1130,1130,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D65CAA82685B,Security,660,30,0.045454545454545456,14316,1383,1383,671.0,False,True,True,True,True,4,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_37AE323B5E34,Technician,400,0,0.0,9618,1059,1059,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B8243E9D9482,Engineer,345,0,0.0,10416,1089,1089,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7DFA11E7C4D7,Tradesman,345,0,0.0,11972,1214,1214,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_743BCABFEBF6,Tradesman,609,0,0.0,12931,1349,1349,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_A755B4422698,Tradesman,345,0,0.0,11740,1177,1177,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_A31A52103F51,Tradesman,345,0,0.0,10543,1107,1107,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E86EB8DF41EE,Technician,630,0,0.0,11929,1201,1201,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_4B4C62826122,Foreman,622,0,0.0,13968,1356,1356,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_0D4666831915,Engineer,345,0,0.0,12728,1297,1297,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_69FE757EE7FB,Security,345,0,0.0,10548,1141,1141,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9099AA6732B4,Technician,345,0,0.0,10578,1119,1119,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1F8DF1652B72,Technician,345,0,0.0,9234,1030,1030,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_88D1841A1963,Technician,212,0,0.0,1363,214,214,214.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5EA8F4EEB76E,Security,345,0,0.0,12763,1327,1327,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E8541DA7A9BB,Administrative Staff,339,0,0.0,9314,996,996,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5C64F6F83842,Security,698,12,0.017191977077363897,12580,1292,1292,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5A5BD408D2E3,Technician,345,0,0.0,9388,1011,1011,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D72B1224546A,Administrative Staff,345,0,0.0,13912,1437,1437,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_CCD6149F9B6B,Technician,356,0,0.0,11224,1197,1197,460.0,False,True,False,False,True,2,HTTP requests above baseline; Device events above baseline,REVIEW REQUIRED
+USER_3D10A6A9E6D7,Administrative Staff,626,0,0.0,9409,1019,1019,346.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DF64C4669160,Security,345,0,0.0,10656,1088,1088,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9F181F4CA58A,Administrative Staff,345,0,0.0,12831,1285,1285,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_00D8706D9482,Technician,345,0,0.0,9102,955,955,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A0EA2F50CD6D,Administrative Staff,706,0,0.0,10873,1148,1148,260.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1B03A6F2C340,IT Admin,2386,1031,0.43210393964794636,5908,680,680,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_2DD8A454B7A6,Engineer,345,0,0.0,10482,1067,1067,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2FBB2DFDA61C,Tradesman,399,0,0.0,9960,1073,1073,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_89985B809C18,Administrative Staff,724,44,0.06077348066298342,9210,1038,1038,28.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_98D202098602,Tradesman,345,0,0.0,9196,989,989,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3A725B520C41,Technician,345,0,0.0,10498,1143,1143,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F33F70624439,Senior Manger,345,0,0.0,12667,1345,1345,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_544C95C28D12,Administrative Staff,659,0,0.0,10938,1180,1180,69.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_467A80155A63,Tradesman,351,6,0.017094017094017096,10448,1134,1134,528.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_EBD4AD592C1C,Technician,626,0,0.0,10460,1109,1109,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_450D1E1DB407,Engineer,345,0,0.0,9265,1002,1002,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EC5667C84971,Engineer,345,0,0.0,10585,1110,1110,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_388DA2D0E8F6,Technician,372,0,0.0,10184,1086,1086,258.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_11604DA9BA24,Director,345,0,0.0,10493,1087,1087,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_71AD9B082860,Tradesman,345,0,0.0,10415,1133,1133,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_418E2C6E153E,Janitor,345,0,0.0,10483,1110,1110,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_85AC668780DE,Engineer,435,36,0.08275862068965517,10477,1151,1151,301.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_7FCA64348AD7,Technician,345,0,0.0,10454,1097,1097,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5B40AA195D3C,Foreman,345,0,0.0,10628,1113,1113,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_751F1DB28CD0,Tradesman,361,5,0.013850415512465374,13746,1333,1333,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_9698990AF966,Technician,345,0,0.0,10432,1103,1103,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_071E688214F4,Administrative Staff,463,0,0.0,10257,1030,1030,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_21D4142D38D1,Tradesman,345,0,0.0,11420,1134,1134,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D62EF9D3480E,Administrative Assistant,345,0,0.0,9327,1012,1012,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_45D62431375C,Foreman,345,0,0.0,9393,1003,1003,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FB888CA021B0,Technician,345,0,0.0,10480,1133,1133,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5DB83DE42F97,Engineer,345,0,0.0,11403,1215,1215,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1AF38CFE1183,Engineer,371,0,0.0,11561,1243,1243,340.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C8A82B60C06C,Foreman,627,0,0.0,9155,1068,1068,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_74E12BD93E74,Senior Manger,345,0,0.0,11336,1204,1204,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2469BB42C375,Administrative Assistant,345,0,0.0,10719,1133,1133,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_58956948C0C0,Engineer,345,0,0.0,12751,1300,1300,0.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_C8FE8E886F8A,Loading Dock,345,0,0.0,10623,1113,1113,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_C16F4C68ADA9,Technician,345,0,0.0,9316,1013,1013,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_068D59D93907,Tradesman,691,0,0.0,8536,931,931,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_642DCB128734,Engineer,345,0,0.0,11442,1170,1170,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CA06937725C9,Foreman,345,0,0.0,11700,1248,1248,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_A896430BFB68,Project Manager,110,12,0.10909090909090909,1874,265,265,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_CB3666D417F7,Engineer,345,0,0.0,10160,1121,1121,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_84C20A894E82,Tradesman,632,0,0.0,9113,1049,1049,592.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_54C8696F2A8B,Janitor,345,0,0.0,7528,972,972,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_BB0991FBAD72,Technician,633,0,0.0,9654,1095,1095,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CFE3CF7BA7EF,Project Manager,59,0,0.0,519,123,123,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2FE3DBC9C951,Engineer,141,0,0.0,2292,348,348,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0AD6CC6D13B0,Administrative Staff,345,0,0.0,11768,1239,1239,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FDFED0E7FA48,Administrative Staff,791,49,0.061946902654867256,9176,1057,1057,16.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_B051F3655B1F,Loading Dock,612,0,0.0,9650,1075,1075,447.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_C727BAB30767,Engineer,345,0,0.0,10972,1211,1211,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EFB90AE44172,IT Admin,2453,1035,0.4219323277619242,5532,739,739,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_D857AA4B409E,Senior Manger,345,0,0.0,9553,1090,1090,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_90CA11A3205B,Engineer,711,0,0.0,10287,1058,1058,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AE09BE6D7AB4,Administrative Staff,710,0,0.0,7710,896,896,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8429D5630975,Project Manager,377,0,0.0,10024,1096,1096,0.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_8EB1D34C1DB3,Engineer,628,0,0.0,7647,1206,1206,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B0BB92DA102A,Engineer,345,0,0.0,8909,953,953,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_67DC1A594F1B,Engineer,259,0,0.0,2711,494,494,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_753DFEBEBFB6,Foreman,735,0,0.0,5253,822,822,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_00BB4B679B45,Senior Manger,345,0,0.0,7319,992,992,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_52BC5AC64182,Security,345,0,0.0,6567,815,815,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4DAFAFC34AF5,VP,345,0,0.0,8033,1111,1111,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7E56A41F769F,Of Council,345,0,0.0,7342,860,860,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_16E219AE9A7F,Tradesman,632,0,0.0,8095,915,915,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_19324F79F495,Administrative Assistant,345,0,0.0,8120,1015,1015,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0CDCE71772BA,Tradesman,136,0,0.0,1584,309,309,83.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F471D1DB5260,Tradesman,677,0,0.0,4725,705,705,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2590C148B1BE,Janitor,686,5,0.007288629737609329,7428,896,896,332.0,False,True,False,False,False,1,HTTP requests above baseline,REVIEW REQUIRED
+USER_40E4BB9EB3C0,Engineer,345,0,0.0,7239,872,872,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6F4C7A13F253,Foreman,345,0,0.0,6491,827,827,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_57CE92F8D3A9,Technician,345,0,0.0,6461,757,757,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E5CCF266BC21,Engineer,345,0,0.0,7103,784,784,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C70B368C92A4,Technician,214,0,0.0,1120,170,170,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FB30A1DB61C0,Foreman,345,0,0.0,5794,908,908,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F54238D5E979,Tradesman,683,65,0.0951683748169839,7196,979,979,32.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_F435A8F76A2D,Tradesman,345,0,0.0,6318,896,896,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F4FA5871FA39,Security,673,1,0.0014858841010401188,5992,901,901,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DB12E1A45C9B,Foreman,345,0,0.0,5065,788,788,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_70C5C8712FFF,Tradesman,622,0,0.0,5636,836,836,131.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_ED7BDA0932F0,Engineer,345,0,0.0,6244,881,881,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_86EA0DD230E0,Tradesman,345,0,0.0,5654,870,870,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5FE8AE75B3C6,Tradesman,638,0,0.0,7390,905,905,519.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_FC619E9EAC56,Administrative Assistant,345,0,0.0,6039,781,781,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0CE63D0517CE,Administrative Staff,345,0,0.0,5402,746,746,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_44662E2815EF,Foreman,345,0,0.0,4720,678,678,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D95E502A478C,Technician,345,0,0.0,4548,630,630,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9BA3FDA3EEAB,Foreman,625,0,0.0,5225,716,716,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D6D125ABEEFD,Administrative Staff,345,0,0.0,5722,733,733,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_613C5496C258,Tradesman,610,0,0.0,5186,717,717,209.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_351D3463B601,Senior Manger,627,0,0.0,6989,885,885,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3C1D65C3710D,Engineer,345,0,0.0,5747,789,789,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EC071542EBD7,Technician,345,0,0.0,4437,652,652,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_00879A4D8D18,Technician,345,0,0.0,6833,891,891,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A1A2C0BC41A2,Foreman,642,1,0.001557632398753894,5603,675,675,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_623537263DD4,Foreman,345,0,0.0,4364,543,543,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B343F3A29785,Administrative Staff,627,0,0.0,5963,695,695,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5B1328BA40CD,Technician,345,0,0.0,4096,538,538,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8C903C3AC28C,Engineer,345,0,0.0,4690,980,980,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C3E66DA3E6B8,Foreman,630,0,0.0,3444,500,500,398.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_B8B4889CBD64,Technician,626,0,0.0,3946,545,545,326.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_BC76992F02A6,Technician,345,0,0.0,4040,612,612,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_52991031B89C,Technician,535,2,0.003738317757009346,2212,513,513,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6F699332FA82,Foreman,650,0,0.0,3839,769,769,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AA84B52BB2A6,Engineer,629,0,0.0,4418,609,609,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BCEA022FF4F0,Foreman,345,0,0.0,3489,704,704,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E5EFA10A0F5A,Engineer,360,0,0.0,3801,551,551,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1F63DF592135,Loading Dock,345,0,0.0,3282,670,670,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5F06D6B0D886,Technician,630,0,0.0,3822,547,547,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_159B797CFCAA,Technician,345,0,0.0,3614,755,755,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A4E927CA33E1,Administrative Assistant,813,65,0.07995079950799508,3332,510,510,159.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_9392E1720A52,Technician,345,0,0.0,2887,489,489,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EFDBFBBAB230,Foreman,345,0,0.0,4673,680,680,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B74AF6566B6E,Administrative Staff,345,0,0.0,2799,420,420,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EE9DD7C5D510,Security,684,0,0.0,3475,534,534,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AF7976D83D53,Engineer,764,0,0.0,3484,541,541,253.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_535715F37E3B,IT Admin,2555,1054,0.41252446183953034,2005,434,434,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_605815EFD352,Administrative Assistant,345,0,0.0,2686,535,535,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_72ED3D36A1A6,Engineer,345,0,0.0,3922,697,697,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D91ACC5F2628,Administrative Staff,779,39,0.05006418485237484,2999,548,548,654.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_B26CD1173697,Technician,413,0,0.0,2829,502,502,260.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FBB8C41EADE1,Administrative Staff,686,39,0.056851311953352766,3189,556,556,45.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_7AE83D6F0A91,Foreman,4,0,0.0,6,5,5,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B79B9E78FFA8,Of Council,740,0,0.0,2272,463,463,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C072DF99DC22,VP,729,0,0.0,3074,470,470,516.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_EC5DDAC40BC0,Tradesman,345,0,0.0,2402,464,464,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CC974C289768,Engineer,608,0,0.0,3574,594,594,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3763F2F15A32,Security,345,0,0.0,2622,413,413,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FD38E08EBA59,IT Admin,2418,1031,0.4263854425144748,1539,280,280,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_2ED0CA3CC951,Administrative Assistant,684,43,0.06286549707602339,2724,410,410,20.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_381A8E15DBD3,IT Admin,2454,1027,0.4185004074979625,1322,276,276,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_452062E0748D,Administrative Assistant,629,0,0.0,2269,401,401,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8C6D53596C6F,Project Manager,345,0,0.0,2575,421,421,65.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_11CD6048AA85,Administrative Staff,345,0,0.0,2967,1368,1368,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_10286BD9748D,Project Manager,698,49,0.07020057306590258,3050,1508,1508,25.0,False,True,True,True,False,3,HTTP requests above baseline; Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_F04B42607E83,Engineer,345,0,0.0,2350,901,901,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1FC1CED60390,Technician,345,0,0.0,2128,309,309,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5B9BB423C26E,Technician,345,0,0.0,1976,1041,1041,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EE1F56CB4E3B,Foreman,345,0,0.0,3040,1465,1465,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_B2F64A3320BE,Technician,345,0,0.0,2288,293,293,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_20DBB1DEBC85,Project Manager,778,58,0.07455012853470437,2155,1103,1103,222.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_302D9794D823,Foreman,345,0,0.0,2690,1343,1343,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CF289BDCE3BB,Engineer,351,0,0.0,2584,1286,1286,329.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CDE5053528BD,Foreman,629,0,0.0,2354,1038,1038,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4E16383A8979,IT Admin,2415,1046,0.4331262939958592,1377,769,769,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_7C154C533502,Foreman,620,0,0.0,2660,1353,1353,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_31BC7741C9C9,Foreman,345,0,0.0,2322,1188,1188,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C733FF960C52,Administrative Assistant,171,0,0.0,710,230,230,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BB8048342CF2,Engineer,345,0,0.0,2598,552,552,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_10B839F8A866,Administrative Staff,345,0,0.0,2900,1431,1431,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_44376F4FD654,Senior Manger,657,20,0.030441400304414,2255,507,507,463.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_5686BCC08C87,Administrative Staff,345,0,0.0,2553,1301,1301,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2BD0983EA262,Foreman,383,32,0.0835509138381201,2223,1128,1128,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_685932404907,Foreman,394,44,0.1116751269035533,2737,1330,1330,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_2BC09DB6586E,Administrative Staff,402,43,0.10696517412935323,3186,629,629,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_55BD680C72D5,Technician,402,50,0.12437810945273632,2144,1164,1164,263.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_5C052E71C82F,Administrative Staff,477,4,0.008385744234800839,796,496,496,8.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_981D12803A63,Engineer,670,0,0.0,2737,1321,1321,205.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_5ECF594CA007,Foreman,670,48,0.07164179104477612,3032,1538,1538,113.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_89C51D216185,Tradesman,677,0,0.0,2555,1289,1289,201.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_6D07D8EE1894,Security,345,0,0.0,1818,963,963,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FF9DD4DB76F8,Senior Manger,628,0,0.0,2273,517,517,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_322FF61E3C02,Loading Dock,409,0,0.0,1519,853,853,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B9D01358D62F,Tradesman,345,0,0.0,2311,1203,1203,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2934434CD46D,Tradesman,629,0,0.0,1946,823,823,652.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_F4E69E750E0C,Foreman,220,0,0.0,831,518,518,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F6735D7614F3,Technician,146,0,0.0,444,285,285,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D547F0E60797,Project Manager,360,13,0.03611111111111111,2608,1287,1287,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C0E4E5BB7491,Senior Manger,345,0,0.0,1818,982,982,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_551451493868,Foreman,648,0,0.0,2421,1313,1313,470.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_3AA9BFE5F178,Tradesman,740,0,0.0,1963,997,997,329.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_94B78C39A323,Engineer,345,0,0.0,2209,1235,1235,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9567F2863513,Engineer,616,0,0.0,1771,993,993,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_27F477A341D9,Foreman,640,2,0.003125,3162,627,627,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_45E3BA36BFA0,Technician,413,0,0.0,2281,942,942,144.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8528D1AE1C9B,Administrative Staff,345,0,0.0,2583,1252,1252,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7649F7D0382F,Security,345,0,0.0,2223,1178,1178,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7B1363D4F237,Technician,644,0,0.0,2761,1078,1078,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_057056FA5AD8,Administrative Assistant,345,0,0.0,2559,1245,1245,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8A5A3AACF807,Administrative Staff,775,42,0.05419354838709677,2379,558,558,411.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6DE4F79BE1DA,Foreman,625,0,0.0,2419,542,542,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_149A9360514B,Engineer,345,0,0.0,2276,1191,1191,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AEB08E5CC407,Engineer,609,0,0.0,2221,1178,1178,456.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EDFDA19CF474,Engineer,673,52,0.07726597325408618,1685,920,920,63.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_4A6DC10C7737,Director,742,0,0.0,2062,1056,1056,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AAF5039C9613,Technician,703,67,0.0953058321479374,1930,1025,1025,619.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_1BF3824B18C7,Technician,345,0,0.0,2768,610,610,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C17412C1B73E,Tradesman,673,45,0.06686478454680535,2364,522,522,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_8E5471206C1C,Administrative Assistant,345,0,0.0,2120,1151,1151,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_41B599E2F3F1,Loading Dock,345,0,0.0,2113,1096,1096,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7479E3D42F14,Technician,461,0,0.0,1961,956,956,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4AE97C2B5E2B,Security,345,0,0.0,2465,1308,1308,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1DC26AF90110,Project Manager,748,1,0.001336898395721925,2434,1217,1217,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3E0F1E789E4A,Engineer,345,0,0.0,1947,1035,1035,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3F222160A3C9,Engineer,345,0,0.0,2389,1270,1270,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7E0DCB77A338,Tradesman,718,0,0.0,2312,1211,1211,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_ED952A0BCCE3,VP,345,0,0.0,1975,1076,1076,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4940D17E8609,Tradesman,345,0,0.0,2209,1181,1181,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BEEC581E916C,VP,345,0,0.0,2204,1181,1181,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1606BE8C3750,Technician,345,0,0.0,2421,1256,1256,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_70FDABB4AAE8,Administrative Assistant,626,0,0.0,1799,970,970,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A733D705A975,Tradesman,736,0,0.0,2178,1148,1148,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_811F72C5D276,Administrative Staff,626,0,0.0,2153,416,416,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_59E700C72DDC,Administrative Assistant,345,0,0.0,1889,976,976,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_11FA97E26329,Project Manager,703,0,0.0,1918,924,924,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2885E9385E84,Tradesman,356,0,0.0,2283,1193,1193,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0CD0BFA68811,Loading Dock,364,18,0.04945054945054945,2491,1307,1307,18.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_901B7CEEDCB6,IT Admin,2493,1077,0.43200962695547535,1299,718,718,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_DE4E99C2DF2E,Foreman,626,0,0.0,1754,941,941,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_877FD2F12C20,Technician,345,0,0.0,1727,402,402,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2865F912155F,Technician,345,0,0.0,2403,1240,1240,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_596BCAF36969,Administrative Staff,627,0,0.0,2162,443,443,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_605CD551D732,Administrative Assistant,345,0,0.0,1754,959,959,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_79D233B42B4E,Of Council,275,0,0.0,390,263,263,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_337D0595902B,Security,345,0,0.0,2169,1143,1143,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_68237AD9F1DF,Engineer,345,0,0.0,2135,1027,1027,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0B51E4B012A6,Technician,345,0,0.0,1779,402,402,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F40D8EBA133B,Technician,362,0,0.0,2309,1231,1231,470.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_58EC01E6433D,Administrative Staff,627,0,0.0,1503,242,242,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_62170292FC19,Technician,383,0,0.0,2110,1083,1083,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4B908D242EB6,Administrative Staff,345,0,0.0,1891,1006,1006,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_403CB79CD098,Loading Dock,334,0,0.0,2129,1099,1099,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BBDF6F772EC5,Administrative Assistant,345,0,0.0,1771,940,940,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6BBED91229C9,Technician,713,0,0.0,1797,848,848,142.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_86B0F4E05BE0,Administrative Staff,345,0,0.0,1591,883,883,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6AD9306D6823,Tradesman,345,0,0.0,1860,1051,1051,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2AB64C1DE0E4,Administrative Staff,345,0,0.0,2020,1095,1095,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8211EA4299F8,Loading Dock,717,0,0.0,2624,510,510,389.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C9EDEC5984DE,Tradesman,345,0,0.0,1855,1004,1004,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4E1FA65BD53F,Technician,345,0,0.0,2688,500,500,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B324D7B89660,Administrative Staff,630,0,0.0,2095,954,954,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9EC7BD5518E0,Foreman,345,0,0.0,1510,341,341,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_81D6EC98F70F,Janitor,345,0,0.0,2650,1417,1417,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_43B0FE5852FD,Technician,345,0,0.0,2356,1264,1264,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_090D59FE2E14,Project Manager,643,0,0.0,2471,487,487,120.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9F8A8E9FAE5C,Senior Manger,345,0,0.0,1772,801,801,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BFBAF47ADD64,Foreman,624,0,0.0,1883,991,991,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B9237525F9EA,Technician,345,0,0.0,2388,467,467,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5CE8DB78099E,Tradesman,624,0,0.0,2186,436,436,187.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A1400D384765,IT Admin,2450,1088,0.4440816326530612,1640,908,908,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_1F549166EB4C,Administrative Staff,345,0,0.0,2342,1227,1227,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8F6A076C1EF7,Technician,345,0,0.0,1784,920,920,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_67C36DCDC4BF,Tradesman,417,53,0.12709832134292565,2196,1155,1155,71.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_30602D4E2396,Tradesman,656,0,0.0,2319,1247,1247,319.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6E98355A6884,Technician,345,0,0.0,1767,373,373,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9A952C5C5FA7,Tradesman,345,0,0.0,2175,1141,1141,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1C8C5DCCB8DE,Tradesman,345,0,0.0,2540,1283,1283,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_2317E87026D1,Administrative Staff,762,54,0.07086614173228346,1836,1003,1003,56.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_474E143E44AE,Tradesman,384,0,0.0,1927,431,431,200.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8FA302127B85,Technician,615,0,0.0,2291,1140,1140,400.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_E6A1A8C0D537,Administrative Staff,627,0,0.0,1758,871,871,65.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_731AE85E2F5E,Administrative Staff,345,0,0.0,2604,1310,1310,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3720625052DB,Administrative Staff,345,0,0.0,2084,1092,1092,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FA83F4F23412,Administrative Staff,345,0,0.0,2103,1154,1154,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5ACB45C1D5AE,Administrative Staff,716,0,0.0,2330,1094,1094,460.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2F3E611C42E9,Tradesman,345,0,0.0,1756,998,998,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C0FAEC98334C,Administrative Assistant,628,0,0.0,1911,1058,1058,248.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_608A5317B48E,Project Manager,345,0,0.0,1918,1043,1043,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B1A2AB21F29A,Janitor,360,0,0.0,2255,1241,1241,69.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F8034CE4D735,Administrative Staff,345,0,0.0,2033,1112,1112,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_382AAF81740F,Administrative Staff,345,0,0.0,2074,833,833,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C5711E4B9E65,Senior Manger,746,55,0.07372654155495978,2091,433,433,292.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_E1B509628C05,Engineer,345,0,0.0,1985,1084,1084,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5AFFC5AE7D02,Tradesman,345,0,0.0,2560,962,962,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_29EC908D3529,Tradesman,345,0,0.0,2283,1118,1118,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CF498837C4E2,Administrative Staff,127,0,0.0,391,224,224,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4D2D4C19B06C,Administrative Staff,677,0,0.0,2043,1085,1085,132.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D23CCD5EAF0F,Engineer,630,0,0.0,1734,371,371,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_69CE74D18412,Administrative Assistant,345,0,0.0,2629,1377,1377,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_AECAF7A33B42,Technician,669,0,0.0,2023,1050,1050,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4FDA33E8D8DF,Tradesman,625,0,0.0,2075,1085,1085,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6A625CC542AA,Engineer,345,0,0.0,2040,1110,1110,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A7608BD9C75A,Technician,627,0,0.0,1938,423,423,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2C572BB25324,Administrative Assistant,624,0,0.0,2770,1088,1088,322.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_62584593EB0A,Project Manager,345,0,0.0,2310,1241,1241,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F2E3073DDC73,Project Manager,345,0,0.0,1964,1037,1037,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_623C95362771,Foreman,345,0,0.0,2549,1362,1362,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B40908D02C36,Foreman,370,17,0.04594594594594595,2763,491,491,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_79C927A2CEE6,VP,345,0,0.0,2045,417,417,192.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5642EFD79400,Administrative Assistant,710,0,0.0,1883,1048,1048,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F87D4E49A685,Administrative Assistant,625,0,0.0,2034,1088,1088,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_86A17A54DE2C,Technician,515,7,0.013592233009708738,773,476,476,18.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A82937AAACE1,Tradesman,345,0,0.0,2247,1165,1165,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A6A88F2DC755,Security,345,0,0.0,1969,1085,1085,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_77A46D2A2C5D,Janitor,661,0,0.0,1885,982,982,323.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A703E8B527EA,Engineer,626,0,0.0,1693,987,987,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_054452A667E2,Project Manager,384,37,0.09635416666666667,2364,1246,1246,311.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_B929CD4D8CCD,Engineer,702,14,0.019943019943019943,1658,882,882,273.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4F023979C392,Administrative Assistant,375,0,0.0,2274,1233,1233,397.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_C24246FA9524,Tradesman,345,0,0.0,1432,808,808,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D940D3F44A1B,Administrative Staff,345,0,0.0,2689,504,504,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E5EA34E73A08,Janitor,361,0,0.0,1923,1060,1060,265.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A92101219E79,Engineer,345,0,0.0,2709,519,519,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_43B85F580B75,Tradesman,345,0,0.0,2296,997,997,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BE7E360F25C0,Technician,670,20,0.029850746268656716,1748,965,965,8.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_228618D1C5A5,Technician,717,20,0.02789400278940028,2111,1113,1113,12.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2F9A10181AC6,Technician,627,0,0.0,1782,966,966,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E56EBD3984DC,Technician,697,0,0.0,1639,904,904,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_518EAEDB09B8,Security,609,0,0.0,2259,962,962,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_482B9AEFDD74,Director,626,0,0.0,2207,424,424,530.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_1E5F986FC651,Administrative Staff,741,0,0.0,2106,435,435,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_82914FEAFCEC,Tradesman,758,66,0.0870712401055409,2102,1125,1125,659.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_D1808867B2DE,Technician,397,8,0.020151133501259445,2108,1115,1115,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7AD962AD4C0D,Security,691,0,0.0,1201,287,287,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BEC12C2F1970,Tradesman,626,0,0.0,2086,1064,1064,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D79DD5357419,Janitor,345,0,0.0,2081,1120,1120,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_56B3000DAAD7,Technician,345,0,0.0,1607,376,376,74.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C6EAF35EAA91,Technician,208,0,0.0,420,280,280,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7993095768F4,Technician,623,0,0.0,2504,1363,1363,402.0,False,False,True,True,True,3,Unique URL count above baseline; Unique domain count above baseline; Device events above baseline,REVIEW REQUIRED
+USER_FF00176A9685,Administrative Staff,751,0,0.0,2062,1078,1078,268.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F0D3521C5FFD,Engineer,711,0,0.0,1961,1105,1105,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_430C60084E75,Engineer,345,0,0.0,2010,375,375,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_10657D3B5B6A,Technician,233,0,0.0,678,420,420,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_437CBD52B2CD,Administrative Staff,345,0,0.0,2043,1131,1131,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F40B7CA74B89,Administrative Staff,345,0,0.0,2622,1379,1379,263.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_35D196FCA2EB,Tradesman,345,0,0.0,1353,754,754,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_77027E9DAD85,Technician,609,0,0.0,1652,956,956,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FA53912FE116,Engineer,610,0,0.0,2526,946,946,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4C15DF182DB8,Administrative Staff,345,0,0.0,2204,1160,1160,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7D21DF45781B,Technician,665,2,0.0030075187969924814,2228,1206,1206,253.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FAF4B37B3A52,Engineer,345,0,0.0,1972,1051,1051,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DAA32FD30478,Administrative Assistant,345,0,0.0,2068,1098,1098,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_557D7D0F36DA,Administrative Staff,178,0,0.0,156,114,114,167.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B5B87AB4ACA6,Technician,345,0,0.0,2227,863,863,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_ACB511C94C7F,Administrative Staff,615,0,0.0,2750,1409,1409,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_536C55AA431F,Technician,727,65,0.08940852819807428,2111,1099,1099,69.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_D3E44CFAD5BA,Technician,345,0,0.0,2294,1238,1238,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D073BA5B1358,Senior Manger,345,0,0.0,1913,345,345,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9D74D07E8190,Administrative Staff,345,0,0.0,1378,744,744,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B5A4F51651CD,Administrative Staff,345,0,0.0,2190,953,953,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3712F14276A9,Of Council,344,0,0.0,1779,978,978,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AC164F205881,Tradesman,673,0,0.0,1886,1019,1019,259.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D3E8EA5CC0CC,Administrative Staff,345,0,0.0,2597,778,778,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AE611C04BAD6,Administrative Assistant,628,0,0.0,1680,962,962,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C58C9DD2C912,Administrative Staff,629,0,0.0,1996,1101,1101,526.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_C2C437B8E31C,Administrative Staff,739,23,0.03112313937753721,1958,729,729,467.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_674265B8325C,Janitor,345,0,0.0,2552,1381,1381,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_3D248C60A2DA,Administrative Staff,457,62,0.13566739606126915,2054,1101,1101,129.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_6F1B4DFDC3F6,VP,628,0,0.0,1692,850,850,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_425A13974277,Tradesman,345,0,0.0,2191,1086,1086,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F742C882A97A,Administrative Staff,373,27,0.07238605898123325,2441,1272,1272,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_3C4DDD30FDB6,Administrative Staff,636,0,0.0,1522,852,852,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_273FCD59142F,Foreman,295,0,0.0,1416,258,258,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_14F1840C00C4,Technician,345,0,0.0,1632,656,656,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_632D17111DD5,Engineer,345,0,0.0,1988,1074,1074,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8B1E5B659438,Technician,345,0,0.0,2328,1219,1219,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8B7995CD0350,Administrative Staff,345,0,0.0,1736,964,964,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1A5193F8AE9B,Administrative Staff,629,0,0.0,1937,1029,1029,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9542EBC83E23,Technician,629,0,0.0,2167,1195,1195,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EF4E122B49B7,Foreman,345,0,0.0,2165,1176,1176,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_369D8BDFAC5A,Security,83,0,0.0,232,175,175,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F4A64D4DBEDB,Engineer,750,52,0.06933333333333333,2169,1186,1186,640.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_FCD1FD330C19,Administrative Staff,654,16,0.024464831804281346,2270,975,975,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C1DFF6DE7D97,Administrative Assistant,345,0,0.0,2178,1190,1190,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_938E28F65C5F,Technician,345,0,0.0,1982,1068,1068,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_96CDD1FB1D05,Tradesman,345,0,0.0,2381,1265,1265,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7010EC8D43E4,Engineer,345,0,0.0,1700,982,982,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0B66E6C04DEA,IT Admin,2649,1018,0.38429596073990185,1656,931,931,322.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_B5B37B5B0785,Tradesman,88,1,0.011363636363636364,63,55,55,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_49612AB0DC70,Senior Manger,345,0,0.0,1735,944,944,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9AF86D4537CB,Tradesman,345,0,0.0,1825,1006,1006,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_93540EA81EF1,Administrative Staff,345,0,0.0,1684,909,909,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4EEA6A547A04,Tradesman,345,0,0.0,1681,989,989,67.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7EC27A732E80,Administrative Assistant,345,0,0.0,1900,1026,1026,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E70BC6335970,Technician,380,0,0.0,2153,1143,1143,71.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_569A91822737,Loading Dock,745,49,0.06577181208053691,2040,1078,1078,74.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_E524C33FBC40,Administrative Staff,639,0,0.0,1580,933,933,527.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_28EB98B093FC,Technician,650,0,0.0,2265,417,417,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5FBA1AC5CDAD,Administrative Assistant,377,31,0.08222811671087533,2275,1242,1242,62.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_91E035BCBF22,Technician,628,0,0.0,1921,978,978,202.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BC5D12A462D6,Engineer,345,0,0.0,1955,1064,1064,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D9E046A634C4,Engineer,745,3,0.004026845637583893,2351,1274,1274,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9679C7194F7A,IT Admin,2490,1092,0.43855421686746987,893,569,569,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_94B5D8A39D0A,Technician,345,0,0.0,2541,1378,1378,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_C2FE9DEDB024,Tradesman,345,0,0.0,1927,1107,1107,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2E76CA39257B,Technician,675,43,0.0637037037037037,1991,1088,1088,270.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_804B0A512C0E,Senior Manger,629,0,0.0,2094,1122,1122,68.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E142D5A8DD4D,Technician,345,0,0.0,1957,1064,1064,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_31DCD69EE604,Administrative Staff,345,0,0.0,2169,897,897,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_897C8189C259,Tradesman,699,0,0.0,1916,875,875,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2B2260DA9154,Foreman,345,0,0.0,1893,1040,1040,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_50F5B55EA52E,Of Council,636,0,0.0,2277,1262,1262,125.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_59E3506CBC1F,Technician,683,45,0.06588579795021962,2484,1116,1116,93.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_DC0BB54D0886,Foreman,345,0,0.0,2285,1249,1249,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_09BEA1A5FFD6,Technician,740,0,0.0,1680,952,952,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_49A378C0018E,Engineer,358,2,0.00558659217877095,2728,1037,1037,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_54A4D9663439,Engineer,729,35,0.04801097393689986,1923,1052,1052,104.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CD8E32BEE5C0,Administrative Staff,629,0,0.0,1902,1068,1068,74.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8F21707E4022,Senior Manger,43,0,0.0,22,19,19,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AEC1CC069D1E,Administrative Staff,345,0,0.0,2041,1163,1163,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A44F0E5883D0,Technician,345,0,0.0,2432,1279,1279,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F448278BB2D0,Engineer,345,0,0.0,2179,1175,1175,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9C6EEA9AF5A0,Engineer,706,0,0.0,2161,1160,1160,405.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FF5FC2EDA7DC,Administrative Staff,345,0,0.0,2254,1035,1035,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CFEEAE9514B0,Technician,630,0,0.0,1922,1072,1072,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_12489066DD53,Tradesman,394,0,0.0,1879,1062,1062,251.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B63DC26F39B8,Engineer,398,25,0.06281407035175879,1982,336,336,298.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_B292A9FB7861,Foreman,345,0,0.0,1987,1106,1106,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B8915921E3ED,Administrative Staff,612,12,0.0196078431372549,978,481,481,624.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_0F4C7FD6E483,Technician,270,0,0.0,763,436,436,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_76FEECF8ACDB,Foreman,345,0,0.0,1889,1039,1039,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6A9DD8427793,Engineer,631,0,0.0,1826,1033,1033,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CFF4961827B8,Foreman,713,54,0.07573632538569425,1764,866,866,20.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_4405B18B9F69,Administrative Assistant,345,0,0.0,2031,1090,1090,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_29FDE43EB7FC,Administrative Staff,345,0,0.0,1310,599,599,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_65D406606ADD,Administrative Staff,345,0,0.0,1748,1058,1058,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_10FED6385203,Administrative Staff,345,0,0.0,1802,967,967,654.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_C787312AB88B,Loading Dock,678,0,0.0,1885,1029,1029,405.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_275D7AA60927,Technician,345,0,0.0,2230,1240,1240,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1FAC466406C3,Project Manager,345,0,0.0,2617,1318,1318,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_4704233EB6C7,Technician,24,0,0.0,17,15,15,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CABC03A2093C,Administrative Staff,345,0,0.0,1980,979,979,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BB92E8B68B45,Tradesman,627,0,0.0,2022,929,929,445.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F49695C05E08,Tradesman,701,7,0.009985734664764621,1580,309,309,6.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E38E59C8C31C,Tradesman,630,0,0.0,1842,988,988,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E8690B1CBF1B,Administrative Assistant,345,0,0.0,1907,1068,1068,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_07140D6F8F37,Administrative Staff,639,0,0.0,1443,626,626,208.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_55D6CD3C78AC,IT Admin,2432,1012,0.4161184210526316,999,537,537,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_4DA7CDECF767,Administrative Staff,345,0,0.0,1564,844,844,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B2D697E0C036,Engineer,696,0,0.0,2021,1105,1105,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DFAE929C7666,Engineer,345,0,0.0,2224,1177,1177,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B48684EB379F,Janitor,658,0,0.0,1546,901,901,470.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_DFE395609316,Administrative Staff,345,0,0.0,2240,400,400,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F00FB7A6CC1A,Technician,694,62,0.0893371757925072,1888,1043,1043,61.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_DA30E3080C26,Engineer,723,0,0.0,1734,867,867,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2B01375FE795,Engineer,345,0,0.0,2029,1115,1115,79.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_255E0127C995,Engineer,345,0,0.0,2209,1214,1214,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_865681DA2381,Foreman,345,0,0.0,2434,1175,1175,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FF9D2452F37A,Administrative Assistant,345,0,0.0,1483,799,799,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1ACD98A7E4A3,Foreman,345,0,0.0,2076,836,836,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_77DACC3BD748,Administrative Assistant,345,0,0.0,2345,1246,1246,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_59891F7DA6C1,Security,345,0,0.0,2253,1253,1253,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FF132C21C3A7,Tradesman,748,0,0.0,1584,607,607,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6E097FBC5910,IT Admin,2471,1022,0.41359773371104813,970,591,591,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_D0839766E4F2,Technician,345,0,0.0,1843,1019,1019,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_65570117503E,Administrative Staff,345,0,0.0,1932,1092,1092,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3261A3E0BA14,Technician,345,0,0.0,2932,1540,1540,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_27A89A8F36DC,Administrative Staff,345,0,0.0,1425,796,796,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_28D9D96758D3,Tradesman,692,12,0.017341040462427744,2243,1180,1180,135.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7D23E9EA56A7,Technician,345,0,0.0,1978,882,882,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_32B325DCB85C,Technician,458,0,0.0,1554,913,913,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_15AEDE9FEFB8,Tradesman,460,0,0.0,1213,729,729,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4ED5236DD795,Janitor,605,0,0.0,2409,1221,1221,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6E42245FAF5E,Administrative Staff,345,0,0.0,1891,618,618,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_27DF8E09780A,Technician,734,0,0.0,1919,615,615,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A535A96BBD90,Engineer,626,0,0.0,2154,1133,1133,587.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_99439F027F89,Tradesman,636,0,0.0,1926,1038,1038,141.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DC3E8FE00991,Administrative Staff,684,0,0.0,1990,1135,1135,132.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8812C028E078,Administrative Staff,345,0,0.0,1652,822,822,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3857FF45ADDD,Engineer,345,0,0.0,2530,1348,1348,0.0,False,False,True,True,False,2,Unique URL count above baseline; Unique domain count above baseline,REVIEW REQUIRED
+USER_30778074D691,Technician,345,0,0.0,2478,1323,1323,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D5C01AB18F0C,Technician,345,0,0.0,2110,1205,1205,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3F392475C2FB,Tradesman,345,0,0.0,1954,926,926,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7022FF59760C,Foreman,345,0,0.0,1596,919,919,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_59E400BF9E0A,Technician,185,0,0.0,474,311,311,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_128626D6974A,Senior Manger,345,0,0.0,2163,1239,1239,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_98CFE19DDF02,Technician,345,0,0.0,1585,785,785,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_74B11319988D,Janitor,746,0,0.0,1708,308,308,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9514175E01C5,Tradesman,737,0,0.0,1872,341,341,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_54E046F5A532,Engineer,606,0,0.0,1606,929,929,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A93905DC3199,Tradesman,623,0,0.0,2084,1111,1111,519.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_318BD9A47EC9,Technician,345,0,0.0,1699,289,289,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9CA95C54CC4C,Engineer,403,22,0.05459057071960298,1786,338,338,28.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7E2E342317E0,Technician,345,0,0.0,2262,1315,1315,123.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_54FD836B0358,Technician,345,0,0.0,2070,1104,1104,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_35AFCB3F2DD6,Tradesman,345,0,0.0,1894,1073,1073,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BDE739775343,Director,345,0,0.0,1851,914,914,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_80729F9C39F7,Engineer,609,0,0.0,1736,984,984,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F6BA2680BF76,Foreman,345,0,0.0,1529,866,866,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8AED13F5F3B5,Janitor,345,0,0.0,2022,343,343,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A95E47C5FC0F,Technician,345,0,0.0,2078,1147,1147,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7CB0566391D6,Tradesman,345,0,0.0,1518,693,693,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6C17A7FD523F,Senior Manger,345,0,0.0,1730,313,313,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D74DF07BB3CB,Engineer,345,0,0.0,2676,1050,1050,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CC480FF42C33,Administrative Assistant,345,0,0.0,1724,943,943,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A6EB21576508,Administrative Staff,747,11,0.014725568942436412,2252,1204,1204,199.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F3C05A8CF38C,Administrative Staff,345,0,0.0,1699,977,977,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C49A45D62A2A,Project Manager,345,0,0.0,1998,1128,1128,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_09698DD67D84,Technician,345,0,0.0,2104,905,905,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_601F2F45427D,Technician,345,0,0.0,2208,1172,1172,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8928879704F0,Janitor,628,0,0.0,1587,568,568,337.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C56D34576693,Janitor,345,0,0.0,2355,1054,1054,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CEA838FBC11B,Technician,681,5,0.007342143906020558,2691,1201,1201,520.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_0F2EF326CD32,Technician,345,0,0.0,1460,839,839,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0B22B6D398A4,Administrative Assistant,345,0,0.0,2394,1023,1023,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4472A396754E,Project Manager,676,0,0.0,2331,978,978,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_920F2545AA99,Engineer,642,0,0.0,1704,965,965,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_087AE6A22789,Senior Manger,260,0,0.0,581,138,138,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4DEB6FEF1655,Administrative Staff,345,0,0.0,1884,1074,1074,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F03949EC8AC1,Administrative Staff,345,0,0.0,1215,531,531,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FF2352EAF5AA,Technician,345,0,0.0,1692,902,902,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3EE1D51AD39C,Janitor,345,0,0.0,1621,909,909,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_60B29FD0CEA9,Of Council,670,0,0.0,1680,851,851,259.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D8AD0D204AB3,Administrative Staff,345,0,0.0,1730,958,958,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4C2B2D077668,Tradesman,410,48,0.11707317073170732,2204,377,377,193.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_E4B0E7B42496,Foreman,345,0,0.0,1946,921,921,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D4A0A804C36B,Engineer,202,10,0.04950495049504951,202,132,132,9.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9A822F100A2E,Technician,609,0,0.0,1195,593,593,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_935FEDD5FCF3,Engineer,345,0,0.0,1650,936,936,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EE50607DE5CA,Administrative Staff,345,0,0.0,2585,1061,1061,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4887D1AD158F,Administrative Staff,107,0,0.0,215,137,137,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_47AA44DADEC7,Engineer,345,0,0.0,2017,357,357,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B077F5436936,Tradesman,345,0,0.0,1782,441,441,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5322F4C16747,Administrative Assistant,345,0,0.0,1784,901,901,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_41FEF31C2DD4,Security,691,0,0.0,1433,278,278,469.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_A846E06C6CF2,Tradesman,611,0,0.0,2094,356,356,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9B82CDDC400F,Project Manager,737,0,0.0,1884,965,965,322.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_876379008CF5,Administrative Staff,345,0,0.0,1766,311,311,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AEB9EC72DEE7,Technician,345,0,0.0,1487,796,796,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_551F0430EC97,Security,345,0,0.0,2414,1008,1008,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3F3D017F03D7,Tradesman,725,0,0.0,1902,1001,1001,451.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_ADC97D128BC6,Tradesman,345,0,0.0,2582,1134,1134,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_67056C7D58B9,Administrative Staff,345,0,0.0,1767,921,921,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_81CD8C9CF2EF,Technician,397,0,0.0,1663,908,908,136.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_39A92D8E8595,Engineer,370,0,0.0,1741,859,859,263.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D83FA2532A02,Administrative Assistant,345,0,0.0,2131,848,848,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_197A05922F2F,Technician,345,0,0.0,2287,1009,1009,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AB30E8A31151,Senior Manger,345,0,0.0,1637,807,807,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4C8AD46326BB,Administrative Staff,641,0,0.0,1669,854,854,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_883D3CC3AC7B,Technician,345,0,0.0,2138,1178,1178,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F7404F4A121E,Foreman,345,0,0.0,1584,785,785,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_501DDCDEA029,Director,376,30,0.0797872340425532,1979,934,934,44.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_41D22EBAB906,Engineer,614,0,0.0,1690,816,816,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_00C64C14E897,Janitor,743,22,0.029609690444145357,1615,804,804,12.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_83BA10E3A265,Technician,345,0,0.0,1504,806,806,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6689EFB013E4,Administrative Staff,694,0,0.0,2137,968,968,465.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0B954691BE1A,Foreman,345,0,0.0,1885,988,988,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1129E3EF0555,Tradesman,656,0,0.0,1902,892,892,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_88F7C04442FA,Technician,345,0,0.0,1655,831,831,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_243D57E5A712,Senior Manger,345,0,0.0,2159,1129,1129,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DD4EFAD160F1,Tradesman,694,0,0.0,1899,842,842,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8B3C8BD18D4F,Administrative Staff,345,0,0.0,2097,935,935,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4985795C7D2F,Technician,661,14,0.02118003025718608,1965,824,824,10.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6441EA023412,Engineer,345,0,0.0,1901,885,885,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_65AAED299DC9,Tradesman,345,0,0.0,1976,943,943,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4A222B5BF9BE,Senior Manger,345,0,0.0,1890,812,812,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9F8F072BF2E1,Tradesman,482,0,0.0,464,184,184,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1EED434F4948,Tradesman,345,0,0.0,1647,795,795,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_54F4D8BEAC71,Tradesman,776,30,0.03865979381443299,1948,872,872,494.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_C0C9E2370765,Engineer,345,0,0.0,2589,1064,1064,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F8C5B12BC9D3,Administrative Staff,677,0,0.0,1207,552,552,524.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_5BDB8563649D,Tradesman,716,0,0.0,1791,842,842,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8E7C511AA723,Tradesman,345,0,0.0,1537,739,739,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3A3251B4434B,Foreman,352,6,0.017045454545454544,1804,820,820,262.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_791F649244BD,Tradesman,627,0,0.0,1928,932,932,661.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_A3A6521D6EFC,Tradesman,345,0,0.0,1907,901,901,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FACB6096960E,Security,345,0,0.0,1736,820,820,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_05F425307C92,Foreman,345,0,0.0,1715,880,880,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_817502EC322C,Technician,345,0,0.0,1812,929,929,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E02723146CA3,Of Council,724,0,0.0,1897,897,897,655.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_29BACE120FDA,Engineer,638,0,0.0,2160,994,994,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_317D6F7FC582,Tradesman,621,0,0.0,1837,927,927,521.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_B0233227F270,Technician,374,0,0.0,1590,804,804,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_03FB083891A8,Administrative Assistant,62,0,0.0,18,15,15,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_61FE172ACEBB,Administrative Assistant,345,0,0.0,1986,931,931,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D69C49638A3B,Administrative Assistant,345,0,0.0,2046,874,874,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4C39CE664EAF,Technician,345,0,0.0,1862,632,632,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6FBF4123E518,Administrative Staff,669,22,0.03288490284005979,1468,692,692,678.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_44901B8F7ACA,Administrative Staff,32,0,0.0,20,19,19,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_444D8D1540F1,Technician,345,0,0.0,1224,562,562,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_130032F06EDF,Tradesman,345,0,0.0,1281,666,666,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7E3DFB578A13,Administrative Staff,345,0,0.0,1755,758,758,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D8D4644C21A6,Technician,345,0,0.0,1637,818,818,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8FFED8D8C359,Administrative Staff,641,0,0.0,1610,908,908,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FD71C16B5C9D,Engineer,345,0,0.0,2020,815,815,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FFF3A92F7F8F,Foreman,166,0,0.0,451,243,243,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9BEE286D9D1E,Administrative Assistant,671,58,0.08643815201192251,2194,1034,1034,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_E9389259F2A3,Foreman,345,0,0.0,2106,923,923,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CF15A00C3A6A,Engineer,345,0,0.0,2383,1035,1035,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_45269125488F,Security,345,0,0.0,2009,852,852,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_51EA7B653164,Administrative Staff,345,0,0.0,1864,891,891,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9F1B06F52A79,Tradesman,635,0,0.0,1429,694,694,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B23E7D306641,Tradesman,703,43,0.06116642958748222,2026,996,996,654.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_F43495D61460,Loading Dock,345,0,0.0,1806,647,647,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_75B24D8869DC,Engineer,345,0,0.0,1591,840,840,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_76FDB600AFB5,Technician,745,0,0.0,1645,707,707,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_49D6C0EABECE,Engineer,626,0,0.0,1647,840,840,458.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_8BF83C9D72FB,Technician,345,0,0.0,1575,464,464,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_155C8CE33A0D,Security,413,0,0.0,1135,611,611,269.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BB04FD735F3E,Administrative Assistant,708,0,0.0,1766,916,916,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E4E01B213F80,Technician,265,0,0.0,831,447,447,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2FB4C867A073,Tradesman,345,0,0.0,1725,744,744,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DA9E980B631B,Administrative Staff,345,0,0.0,1355,672,672,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0A60AD3DE7E4,Tradesman,624,0,0.0,1832,593,593,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CDE483BDCE91,Senior Manger,628,0,0.0,1478,759,759,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FF969622779E,Administrative Staff,345,0,0.0,1610,732,732,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6A958CE67E1F,Tradesman,243,0,0.0,192,132,132,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AF8D63433D22,Administrative Assistant,676,27,0.03994082840236687,1630,714,714,35.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_487F2657BF6C,Project Manager,439,53,0.12072892938496584,2000,957,957,255.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_5EB19C61CBF3,Technician,345,0,0.0,1838,981,981,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_34B83A3BA0D0,Loading Dock,345,0,0.0,1854,783,783,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8747C3DB17EB,Technician,719,0,0.0,1899,950,950,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4CC07183F38B,Administrative Assistant,674,9,0.013353115727002967,2067,1055,1055,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CBD28C72281F,Technician,654,43,0.06574923547400612,2015,814,814,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_32F7417E50BC,Administrative Staff,748,27,0.03609625668449198,1271,685,685,45.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1EC35032B27D,Director,671,8,0.011922503725782414,1781,821,821,132.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_86E1F93BA48A,Technician,345,0,0.0,1925,1037,1037,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_312A1842FA7F,Loading Dock,345,0,0.0,1549,777,777,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B5039035D6F5,Director,345,0,0.0,1598,779,779,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_76861396B56C,Engineer,345,0,0.0,1767,884,884,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7B8B84FCA6FE,Administrative Staff,345,0,0.0,2196,919,919,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EB955EE9DC4F,Foreman,609,0,0.0,2004,1052,1052,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E4BAFF0B39A7,Security,345,0,0.0,1919,870,870,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D23E2BA95CC5,Security,611,0,0.0,1683,834,834,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4DD9052FDCA8,Foreman,345,0,0.0,1545,821,821,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2B8FFA210F4D,Tradesman,362,0,0.0,1795,665,665,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DA2FB6C5EF84,Director,628,0,0.0,1857,693,693,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5385E2A1BF01,Engineer,624,0,0.0,1236,642,642,655.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_AC4052299A06,Tradesman,345,0,0.0,1595,783,783,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C6E2FB60A77D,Janitor,345,0,0.0,1606,824,824,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_87FC464B962F,Engineer,345,0,0.0,1318,641,641,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_853B8D599DFC,Janitor,367,0,0.0,1733,792,792,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F9B84B4AFAA6,Security,345,0,0.0,2428,1157,1157,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7EE881D3439C,Technician,675,0,0.0,1643,528,528,193.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_738C01BECBB1,Foreman,345,0,0.0,1584,788,788,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_895461F419D4,Administrative Staff,431,0,0.0,1401,499,499,595.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_1B1271404D2D,Administrative Assistant,345,0,0.0,1554,805,805,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0ED1FDEC4816,Tradesman,345,0,0.0,2153,1097,1097,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3CC7724150F1,Director,345,0,0.0,1701,765,765,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8DDBDF15236D,Foreman,238,0,0.0,520,309,309,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FBFC320D7FC7,Administrative Staff,345,0,0.0,1945,882,882,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D6EABC1764B8,Technician,625,0,0.0,1637,619,619,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_735455939D38,Administrative Staff,630,0,0.0,1646,844,844,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_138201E39262,Senior Manger,345,0,0.0,2001,1067,1067,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B22451225F26,Project Manager,365,5,0.0136986301369863,2345,1135,1135,255.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6971123624EA,Administrative Assistant,345,0,0.0,1928,704,704,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D30A32D5FFF1,Engineer,345,0,0.0,1760,820,820,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_95F69E87DDB7,Technician,345,0,0.0,2429,1172,1172,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FE9EE61AD26A,Administrative Staff,345,0,0.0,1854,697,697,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_04A56760BDB4,Tradesman,345,0,0.0,2411,860,860,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8029BA04AF61,Engineer,681,0,0.0,1975,875,875,523.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_1CF0F1281C7D,Senior Manger,639,0,0.0,1640,820,820,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6EFEE3B73981,Technician,146,0,0.0,334,175,175,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D1A1C8F480E0,Foreman,617,0,0.0,1439,680,680,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_677059144AC3,Foreman,345,0,0.0,1548,555,555,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_278311ADB574,Foreman,345,0,0.0,1761,559,559,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F82B4CC10946,Engineer,345,0,0.0,1469,520,520,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_425C5AC74E96,Administrative Assistant,619,0,0.0,1709,730,730,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B51E055B862E,Security,345,0,0.0,1738,871,871,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_78A2B983BFB4,Foreman,358,0,0.0,412,244,244,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2B3FB7E4352B,Director,345,0,0.0,1460,761,761,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C04930E81358,Technician,682,56,0.08211143695014662,2388,1008,1008,645.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_1514CB441A32,Administrative Assistant,345,0,0.0,1636,693,693,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_101DA0C613A8,Engineer,345,0,0.0,1754,826,826,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E5C663AF6618,Engineer,345,0,0.0,1977,897,897,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4E2D00163E7C,Administrative Staff,345,0,0.0,2145,859,859,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8037DCE7B5B3,Administrative Assistant,131,0,0.0,282,177,177,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5CF6EE1D9526,Engineer,717,56,0.07810320781032078,2068,1124,1124,30.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_D5B150C37872,Project Manager,345,0,0.0,1527,826,826,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_057077886FB6,Engineer,345,0,0.0,1763,887,887,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B8F7325188A9,Engineer,44,0,0.0,45,43,43,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_725726EA4403,Technician,345,0,0.0,1763,873,873,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B1B0FC8A3C6E,Engineer,345,0,0.0,1897,961,961,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CA6AC7D0D9F0,Technician,631,0,0.0,1229,642,642,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_55457E124FB4,Tradesman,345,0,0.0,1745,736,736,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_94D921E31003,Tradesman,651,2,0.0030721966205837174,2056,963,963,517.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_AF879506B284,Security,692,59,0.08526011560693642,2149,1010,1010,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_1398BA2E29AA,Technician,457,2,0.00437636761487965,1548,619,619,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_41DC9D0C1729,Engineer,549,0,0.0,1078,584,584,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_99C9235DA738,Engineer,652,14,0.02147239263803681,2119,974,974,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C1A699B0F630,Technician,345,0,0.0,2058,1026,1026,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D4D460006EBB,Administrative Assistant,674,22,0.032640949554896145,1938,760,760,95.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AC345B415816,Engineer,345,0,0.0,1962,634,634,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0461D3580B01,VP,345,0,0.0,1707,690,690,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0587876D2D2B,Tradesman,345,0,0.0,1527,741,741,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1674A3110FA1,Technician,345,0,0.0,1493,785,785,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C631E09D8890,Tradesman,345,0,0.0,1615,735,735,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C081525EDDA9,Foreman,345,0,0.0,1639,750,750,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D9020FAA4079,Tradesman,744,0,0.0,1645,784,784,268.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7323B4EFDD67,Administrative Staff,345,0,0.0,2167,956,956,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B85C1B3BBDFF,Director,396,45,0.11363636363636363,1594,643,643,259.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_412BBC2FCEAF,Foreman,345,0,0.0,1673,832,832,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9170A06B00CA,Technician,345,0,0.0,1934,918,918,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C8BC3426F50F,Administrative Staff,620,0,0.0,1839,799,799,593.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_F2368BC78B4C,Administrative Staff,345,0,0.0,1709,802,802,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_44871B8DA325,Administrative Assistant,618,0,0.0,1741,670,670,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_36616554A47B,Tradesman,719,0,0.0,1741,751,751,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7B26219484C0,Janitor,345,0,0.0,1489,792,792,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EB5696A6C1D4,Engineer,415,14,0.033734939759036145,2065,1010,1010,464.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_FB4A79684DCA,Tradesman,345,0,0.0,1232,535,535,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5EF9415B5AAB,Administrative Staff,719,0,0.0,1353,617,617,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D92C43A9C6DC,Tradesman,733,0,0.0,1724,804,804,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5D2C98987F5B,Administrative Assistant,345,0,0.0,2136,685,685,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5D7095AC7E6A,Administrative Staff,601,0,0.0,1579,867,867,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C0841C414CDD,Engineer,345,0,0.0,1724,874,874,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5EA6187CD717,Tradesman,625,0,0.0,1721,842,842,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6950D8748147,Project Manager,345,0,0.0,1623,742,742,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_16E96C26CE71,Foreman,639,8,0.012519561815336464,1559,512,512,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2F6E6C571B8B,Engineer,418,39,0.09330143540669857,1648,777,777,69.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_2D08C5C15D35,Technician,621,0,0.0,1363,322,322,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_85224B30B56A,Engineer,345,0,0.0,2303,1073,1073,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_36024ADFF586,Security,718,12,0.016713091922005572,1324,415,415,6.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FA39134BD034,Administrative Staff,681,41,0.06020558002936858,1908,606,606,616.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_53F5FFDD6499,Janitor,419,22,0.05250596658711217,1850,978,978,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_D006D588A47C,Administrative Assistant,345,0,0.0,1389,574,574,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_963E487861C4,Administrative Assistant,345,0,0.0,1549,808,808,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_394B7D524177,Tradesman,345,0,0.0,1479,785,785,190.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8FC305C75290,Administrative Staff,345,0,0.0,1489,739,739,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_375B11AFF127,Tradesman,345,0,0.0,2139,715,715,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_72E56BEA1A2E,Administrative Staff,345,0,0.0,1963,915,915,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_44777C9F8013,Administrative Assistant,345,0,0.0,1287,616,616,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_86DD707211E5,Engineer,618,0,0.0,1544,660,660,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9DDC37B0C338,Senior Manger,339,0,0.0,1669,624,624,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_681B0491C2F9,Project Manager,616,0,0.0,1710,844,844,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7613ABA1B6F9,Senior Manger,397,0,0.0,1308,688,688,395.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_FB4275F9D7C3,Administrative Assistant,590,0,0.0,1279,659,659,450.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_0DD1512D9185,Technician,136,0,0.0,294,186,186,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_88D394CE4625,Engineer,345,0,0.0,2075,950,950,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7AB27D24E940,Engineer,345,0,0.0,1993,908,908,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_46F8162442FE,Technician,626,0,0.0,1709,886,886,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_600941883EC7,Engineer,345,0,0.0,1624,923,923,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_AFBA674DC046,Tradesman,345,0,0.0,1803,899,899,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FD69BD7EE84A,Engineer,345,0,0.0,1650,778,778,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EBDE6CC49621,Administrative Staff,345,0,0.0,1911,632,632,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DA8D094B7924,Administrative Staff,345,0,0.0,1850,367,367,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D1AB42C6808A,Technician,345,0,0.0,1789,901,901,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2737A7BB3298,Foreman,389,43,0.11053984575835475,1777,892,892,71.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_B7A9499D01DA,Administrative Staff,345,0,0.0,1715,892,892,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_56E36B894929,Administrative Staff,345,0,0.0,1894,913,913,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D0B561FE9B3E,Tradesman,345,0,0.0,1717,831,831,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_48CA80304A7E,Technician,345,0,0.0,2025,880,880,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_60F699A63622,Technician,698,0,0.0,1693,661,661,518.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_FCED87AA3D70,Tradesman,345,0,0.0,1705,432,432,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B88DF8960FA4,Engineer,345,0,0.0,1190,620,620,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5130A28D7B29,Tradesman,646,21,0.032507739938080496,1729,384,384,122.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_537DA21DDB28,Foreman,345,0,0.0,1757,884,884,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B53D48EE9269,Senior Manger,611,0,0.0,1675,388,388,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DBBC5E54046B,Foreman,345,0,0.0,1606,834,834,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B87265696458,Technician,345,0,0.0,1656,638,638,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4F78DBE9D6DE,Engineer,44,0,0.0,41,37,37,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_82133E759026,Administrative Staff,345,0,0.0,1787,888,888,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_845160BB6814,Janitor,746,0,0.0,1742,371,371,400.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_FD598BCC7BD9,Security,345,0,0.0,1853,893,893,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_369E708E60DB,Tradesman,644,0,0.0,1715,923,923,119.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6A3DE55B6E20,Security,570,0,0.0,681,206,206,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1598A59C209F,Administrative Staff,616,0,0.0,2054,1119,1119,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1A7CE51D7842,Engineer,88,0,0.0,186,145,145,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0D37B041A00A,Engineer,674,55,0.08160237388724036,1526,802,802,432.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_CAE49638963D,Administrative Staff,456,0,0.0,1252,671,671,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B6348527619B,Tradesman,345,0,0.0,1700,757,757,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7BC7013A3090,Technician,657,32,0.0487062404870624,1707,714,714,14.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_629564D3A175,Administrative Staff,345,0,0.0,1228,642,642,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_32FF0B816062,Technician,345,0,0.0,2017,944,944,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_601C2629E703,Technician,345,0,0.0,1835,940,940,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_670EC0255048,Administrative Staff,345,0,0.0,1550,838,838,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9CEA7ADB5476,Director,678,0,0.0,1315,694,694,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3EBD05A004F9,Administrative Assistant,345,0,0.0,1449,760,760,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_558F8600C2FE,Senior Manger,345,0,0.0,1823,944,944,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F7CBF28E2992,Engineer,345,0,0.0,1938,641,641,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_ADA34CAA1BD6,Administrative Staff,624,0,0.0,1593,827,827,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_119FCEA17633,Tradesman,345,0,0.0,1389,722,722,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4099A8E58CBE,Technician,720,0,0.0,1334,578,578,515.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_AB120EE823A0,Technician,698,59,0.08452722063037249,1673,667,667,398.0,True,False,False,False,True,2,Unusual after-hours login pattern; Device events above baseline,REVIEW REQUIRED
+USER_13287B6A44AB,Administrative Assistant,345,0,0.0,1800,716,716,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_17D46F5EC094,Administrative Staff,345,0,0.0,1583,654,654,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_635EB4289467,Technician,345,0,0.0,1626,622,622,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5585A44BC605,Technician,485,5,0.010309278350515464,529,325,325,252.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_378A2A6E505A,Administrative Staff,345,0,0.0,1716,818,818,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_342B35E4225F,Engineer,19,0,0.0,5,5,5,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_09E1A6BFF469,Administrative Staff,345,0,0.0,2033,857,857,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7767FA4CAB0E,Administrative Staff,345,0,0.0,1422,756,756,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0EDFD279B028,Technician,618,0,0.0,2061,1031,1031,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_63A0CF9709B2,VP,345,0,0.0,1804,691,691,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0D0A458FE2C1,Of Council,740,35,0.0472972972972973,1528,373,373,350.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7142D436CF83,Tradesman,345,0,0.0,1212,659,659,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E775BA676B8F,Administrative Assistant,345,0,0.0,1828,949,949,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F558EA8DAC5D,Project Manager,345,0,0.0,1523,637,637,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BF8C9748A745,Senior Manger,345,0,0.0,1403,661,661,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4DEABBCB9633,Tradesman,644,0,0.0,1222,567,567,258.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_ECF0B4D164FB,Engineer,345,0,0.0,1791,860,860,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FF17301C9A13,Administrative Staff,445,0,0.0,1646,784,784,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_93AF7FAB5E0E,Tradesman,345,0,0.0,1729,570,570,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6FF544CF5489,Foreman,699,48,0.06866952789699571,2185,561,561,609.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_2D8BB7B8318B,Technician,345,0,0.0,1538,739,739,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4DC0CB30F3D9,Administrative Assistant,345,0,0.0,1595,842,842,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_844FAF80F7CF,Administrative Staff,642,0,0.0,1188,581,581,124.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7031665306D1,Project Manager,629,0,0.0,2195,450,450,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_102CC5820913,Engineer,345,0,0.0,1780,942,942,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_35EA274B7B77,Tradesman,627,0,0.0,1617,838,838,528.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_6E4641E1DF0C,Engineer,619,0,0.0,1626,583,583,656.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_415D28B2BB61,Technician,345,0,0.0,1809,359,359,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5CC5C79946D2,Tradesman,345,0,0.0,1637,349,349,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A9B9459E1FF7,Project Manager,628,0,0.0,1906,588,588,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_30B1BC0F0E77,Technician,455,0,0.0,1569,793,793,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5233D81FEDB8,Technician,345,0,0.0,1421,574,574,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A7BD324FC6AE,Administrative Staff,604,0,0.0,1418,433,433,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CDE6CEB2709A,Administrative Assistant,612,0,0.0,1741,896,896,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8BF87D194A2A,Administrative Staff,345,0,0.0,1472,559,559,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4FB90B6C52C5,Technician,345,0,0.0,2025,540,540,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_89C2BDB91235,Technician,345,0,0.0,1695,852,852,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_52960192F338,Engineer,432,0,0.0,1070,488,488,196.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2852605CA87D,Technician,641,0,0.0,1462,750,750,517.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_0EE359ED74FC,Technician,703,36,0.051209103840682786,2221,932,932,14.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_80535DD405F0,Administrative Staff,345,0,0.0,1571,546,546,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_864F4088F932,Foreman,627,0,0.0,1770,391,391,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E7EEA86D94B0,Director,345,0,0.0,1766,927,927,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D2E8D999FB4B,Tradesman,345,0,0.0,1904,993,993,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9D4432FF37D1,Technician,716,0,0.0,1310,622,622,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9FBEB9E85B8B,Technician,103,0,0.0,200,145,145,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EAEB0F68E8E6,Loading Dock,345,0,0.0,1319,325,325,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_78D39E8FAE09,Security,345,0,0.0,1711,869,869,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0F28906D7F65,Tradesman,682,38,0.05571847507331378,1923,711,711,269.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_C4D30184B4B5,Engineer,345,0,0.0,1685,864,864,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3D67D9934EF4,Tradesman,345,0,0.0,1602,505,505,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_59D70A497DF8,Foreman,345,0,0.0,1903,971,971,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_42F74BC917D3,Technician,367,0,0.0,977,338,338,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DC03D74A6DBF,Janitor,369,1,0.0027100271002710027,1613,363,363,254.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DEF4F386F6AE,Technician,345,0,0.0,1257,713,713,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_45DCDC079F52,Administrative Staff,280,0,0.0,592,172,172,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_934449A076AF,Janitor,345,0,0.0,1469,323,323,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_261D5965680D,Technician,345,0,0.0,1652,373,373,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_948776A02CFA,Technician,345,0,0.0,1403,458,458,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8ED3572DA8E2,Technician,345,0,0.0,1242,489,489,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5C37D94F5F46,Administrative Staff,710,0,0.0,1464,346,346,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_70D70FAFA5DA,Engineer,345,0,0.0,1615,799,799,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_18C13B3680CA,Foreman,359,0,0.0,1207,659,659,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_BA30E0E846B9,Senior Manger,345,0,0.0,1246,383,383,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_357F4E1B76B3,Administrative Assistant,345,0,0.0,1374,553,553,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F619D96D82A8,Engineer,652,10,0.015337423312883436,1212,602,602,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_68B323450B47,Janitor,345,0,0.0,1950,724,724,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_690AEE389C0C,Engineer,680,51,0.075,2093,850,850,58.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_5B0EE11445D4,Administrative Staff,412,0,0.0,1100,607,607,316.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C842CB798F99,Administrative Staff,345,0,0.0,1352,322,322,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_EE5D529FE50B,Senior Manger,345,0,0.0,1546,612,612,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1CB87169AB6C,Project Manager,371,0,0.0,1378,720,720,391.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_8CCE4C7F328C,Administrative Staff,741,26,0.03508771929824561,1570,460,460,11.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_039A6601E7A7,Foreman,365,0,0.0,1345,398,398,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F316759EC476,VP,713,0,0.0,1603,334,334,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_8B8B48966B34,Administrative Staff,345,0,0.0,1577,623,623,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_712C014CEFBD,Engineer,161,0,0.0,302,198,198,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_833FCD7128DC,Tradesman,345,0,0.0,1695,854,854,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_146AB6BB60CD,Technician,617,0,0.0,1846,851,851,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DD929036F7C2,Janitor,345,0,0.0,1976,949,949,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FECF2CC05A2E,Tradesman,715,6,0.008391608391608392,1614,884,884,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7D49CE39E13E,Administrative Assistant,345,0,0.0,1749,905,905,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_40B1A243D9A1,Tradesman,345,0,0.0,1126,448,448,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CE52E79BF3FC,Administrative Staff,345,0,0.0,1921,932,932,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C1FA59940B70,Tradesman,345,0,0.0,1711,865,865,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_42C1A43C015F,Engineer,623,0,0.0,1675,786,786,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_408755C1CB77,Technician,345,0,0.0,1725,569,569,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1833A4482541,Engineer,44,0,0.0,30,25,25,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_50C9C065719E,Administrative Staff,345,0,0.0,1690,830,830,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D3D84578F49E,VP,635,0,0.0,1411,436,436,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D4A9216B6974,Technician,633,0,0.0,1383,633,633,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D68A9AD5C4B7,Administrative Staff,345,0,0.0,1550,819,819,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_39398B4F44B4,Engineer,334,0,0.0,1816,885,885,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2030D4BD8727,VP,685,12,0.017518248175182483,1914,893,893,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_B5676912829D,Tradesman,617,0,0.0,1871,974,974,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_DF6DB2B0D65C,Administrative Staff,345,0,0.0,1597,772,772,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0EAF744D09D3,Administrative Staff,714,0,0.0,1220,581,581,338.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_72959880370D,Security,345,0,0.0,1371,557,557,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_84B840AC932A,Tradesman,735,0,0.0,1506,626,626,379.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6703E4B6B80F,Technician,345,0,0.0,1556,805,805,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_42FC7F62AEEA,Administrative Staff,345,0,0.0,1795,927,927,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5D67D9F76BE8,Administrative Staff,345,0,0.0,1498,802,802,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C5BDEA8A15CC,Foreman,345,0,0.0,1374,697,697,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_524B0C91C6F6,Foreman,345,0,0.0,1378,695,695,135.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_F6AA9AAD7313,Engineer,639,0,0.0,1483,805,805,395.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E487CDEF713F,Administrative Staff,205,0,0.0,311,216,216,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2BBAB284DA47,Technician,461,0,0.0,1198,497,497,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7905440B799A,Engineer,384,33,0.0859375,2049,981,981,297.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_456459B5D9C4,Tradesman,610,0,0.0,1723,919,919,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7EC8EE37CAE7,Administrative Assistant,345,0,0.0,1595,841,841,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_E7F63270EE42,Technician,345,0,0.0,1679,792,792,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_188553CE776D,Administrative Staff,345,0,0.0,1848,856,856,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_FD151A4E245C,Director,345,0,0.0,1334,721,721,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5F3BBD10C665,Administrative Staff,345,0,0.0,1843,888,888,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_17EE32A823B5,Engineer,371,19,0.05121293800539083,1881,989,989,199.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_A5A6B2EEFF51,Administrative Assistant,345,0,0.0,1612,514,514,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3E6CC7F41614,Administrative Staff,345,0,0.0,1344,640,640,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0DB43423404F,Administrative Assistant,682,0,0.0,1338,720,720,595.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_3A63098B44EE,Foreman,345,0,0.0,1715,471,471,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7A1A382B9CBE,Administrative Assistant,294,0,0.0,299,173,173,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_65CD30AA81BE,Security,345,0,0.0,1778,803,803,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B5CE21FABB65,Technician,626,0,0.0,1350,719,719,189.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_CD7980D562F4,Tradesman,345,0,0.0,1345,434,434,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_6970F179EAAA,Project Manager,609,0,0.0,1644,543,543,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_364BBBA414BF,Tradesman,613,0,0.0,1589,749,749,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_2ECBF28B2731,Technician,626,0,0.0,1362,771,771,395.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_BCAD5302D32C,Administrative Assistant,631,0,0.0,1544,621,621,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_94CADC071013,Security,723,36,0.04979253112033195,1390,576,576,342.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_368ACA8A7FE7,Foreman,345,0,0.0,1562,634,634,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9BC558BB2799,Engineer,626,0,0.0,1319,634,634,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_37D413BF4BCA,Tradesman,378,33,0.0873015873015873,1415,716,716,65.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_95753B6E4B03,Foreman,345,0,0.0,1501,755,755,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3C716D08DDD6,Engineer,407,11,0.02702702702702703,1635,735,735,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_B407EED1BEE7,Administrative Staff,345,0,0.0,1658,887,887,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1256997BE899,Technician,345,0,0.0,1660,871,871,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7874AB031426,Technician,360,15,0.041666666666666664,1942,401,401,0.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_EF4F72CA1013,Security,345,0,0.0,1868,657,657,387.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_C365035550C1,Senior Manger,716,0,0.0,1300,634,634,340.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5A659B6AF392,Technician,345,0,0.0,1681,881,881,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_ED57A18617C2,Foreman,345,0,0.0,1724,304,304,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0252AF26A465,Engineer,625,0,0.0,1536,511,511,656.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_09EB99C50DC5,Tradesman,345,0,0.0,1598,845,845,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_4362F5E27F01,Technician,345,0,0.0,1690,900,900,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_0A89E1755E20,Technician,345,0,0.0,1125,479,479,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_C1B0F6C38E3A,Tradesman,345,0,0.0,1522,814,814,206.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_7F2C33485A6A,Project Manager,431,0,0.0,1186,463,463,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_3EC3E7EC3631,Tradesman,345,0,0.0,1659,505,505,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_45AA8EA5AEEB,Foreman,692,0,0.0,1646,310,310,264.0,False,False,False,False,True,1,Device events above baseline,REVIEW REQUIRED
+USER_73C148671DB4,Technician,345,0,0.0,1667,869,869,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_717437B77C4C,Janitor,720,0,0.0,1275,417,417,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9BA88C405FD2,Security,669,46,0.0687593423019432,1947,987,987,72.0,True,False,False,False,False,1,Unusual after-hours login pattern,REVIEW REQUIRED
+USER_6CBD91A52A09,Administrative Assistant,345,0,0.0,1549,602,602,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_9159ED6D4990,Project Manager,345,0,0.0,1458,613,613,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_54BF8FC0FCE8,Administrative Staff,629,0,0.0,1337,677,677,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_45FDF21165D9,Administrative Staff,345,0,0.0,1508,767,767,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_5A0E587C75A0,Administrative Assistant,627,0,0.0,1465,727,727,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_D1CA9DBA607B,Engineer,624,0,0.0,2034,988,988,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_1AA0F819276E,Technician,674,0,0.0,1663,617,617,268.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_91BE135908A0,Engineer,345,0,0.0,1723,893,893,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED
+USER_139B9F06500F,Technician,345,0,0.0,1412,795,795,0.0,False,False,False,False,False,0,,NO RULE TRIGGERED

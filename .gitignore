@@ -8,3 +8,4 @@ dataset/
 *.tar.bz2
 
 .env
+.privacy_key
