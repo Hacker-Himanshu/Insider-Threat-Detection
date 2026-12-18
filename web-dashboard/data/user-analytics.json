@@ -1,0 +1,74 @@
+{
+  "totalUsers": 1000,
+  "referenceUsers": 950,
+  "roleCount": 15,
+  "roles": [
+    {
+      "role": "Administrative Assistant",
+      "users": 75
+    },
+    {
+      "role": "Administrative Staff",
+      "users": 165
+    },
+    {
+      "role": "Director",
+      "users": 16
+    },
+    {
+      "role": "Engineer",
+      "users": 144
+    },
+    {
+      "role": "Foreman",
+      "users": 83
+    },
+    {
+      "role": "IT Admin",
+      "users": 12
+    },
+    {
+      "role": "Janitor",
+      "users": 27
+    },
+    {
+      "role": "Loading Dock",
+      "users": 15
+    },
+    {
+      "role": "Of Council",
+      "users": 8
+    },
+    {
+      "role": "Project Manager",
+      "users": 30
+    },
+    {
+      "role": "Security",
+      "users": 43
+    },
+    {
+      "role": "Senior Manger",
+      "users": 35
+    },
+    {
+      "role": "Technician",
+      "users": 194
+    },
+    {
+      "role": "Tradesman",
+      "users": 141
+    },
+    {
+      "role": "VP",
+      "users": 12
+    }
+  ],
+  "averages": {
+    "totalLogins": 470.88,
+    "afterHoursLoginRatio": 0.012,
+    "httpRequests": 3451.66,
+    "uniqueUrls": 865.54,
+    "deviceEvents": 65.67
+  }
+}

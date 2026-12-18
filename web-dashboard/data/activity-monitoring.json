@@ -1,0 +1,37 @@
+{
+  "totalUsers": 1000,
+  "channels": {
+    "logon": {
+      "totalLogins": 470877,
+      "totalLogoffs": 378702,
+      "afterHoursLogins": 16449,
+      "weekendLogins": 406,
+      "avgLoginsPerUser": 470.88,
+      "avgLoginsPerActiveDay": 1.41,
+      "avgUniqueLoginPcs": 22.47,
+      "avgUniqueLoginDays": 334.55,
+      "usersWithAfterHoursLogin": 147,
+      "usersWithWeekendLogin": 101,
+      "usersWithMultipleLoginPcs": 294
+    },
+    "device": {
+      "totalDeviceEvents": 65668,
+      "totalConnects": 34516,
+      "totalDisconnects": 31152,
+      "avgDeviceEventsPerUser": 65.67,
+      "activeDeviceUsers": 228,
+      "avgDeviceEventsAmongActiveUsers": 288.02,
+      "avgUniqueDeviceDaysAmongActiveUsers": 150.41
+    },
+    "http": {
+      "totalHttpRequests": 3451665,
+      "afterHoursHttpRequests": 148325,
+      "avgHttpRequestsPerUser": 3451.66,
+      "avgUniqueUrlsPerUser": 865.54,
+      "avgUniqueDomainsPerUser": 865.54,
+      "avgHttpPerActiveDay": 14.89,
+      "avgAfterHoursHttpRatio": 0.0397,
+      "usersWithAfterHoursHttp": 427
+    }
+  }
+}

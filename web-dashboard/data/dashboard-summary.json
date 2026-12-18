@@ -1,0 +1,26 @@
+
+{
+  "project": "Insider Threat Detection Using Machine Learning",
+  "dataset": "CERT Insider Threat Dataset - R1",
+  "statistics": {
+    "totalUsers": 1000,
+    "flaggedUsers": 213,
+    "referenceUsers": 950,
+    "roleProfiles": 15,
+    "behavioralFeatures": 26,
+    "activityIndicators": 5,
+    "ldapMatches": 1000
+  },
+  "indicators": [
+    { "name": "After-hours login patterns", "count": 79 },
+    { "name": "Excessive web activity", "count": 68 },
+    { "name": "Unusual URL volume", "count": 66 },
+    { "name": "Unusual domain volume", "count": 66 },
+    { "name": "Unusual device activity", "count": 72 }
+  ],
+  "models": [
+    "Isolation Forest",
+    "K-Means"
+  ],
+  "status": "Experimental analysis"
+}

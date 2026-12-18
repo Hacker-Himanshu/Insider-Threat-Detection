@@ -9,3 +9,6 @@ dataset/
 
 .env
 .privacy_key
+node_modules/
+.next/
+out/
